@@ -20,5 +20,5 @@
 ![Group 16](https://user-images.githubusercontent.com/78816754/137947200-5567cbf0-095b-4452-898a-7836f79139fc.png)
 # &nbsp; 
 
-# &nbsp; &nbsp; &nbsp; [ 모바일 - 마이페이지 👉🏻 마이페이지 수정 유효성검사 페이지 👉🏻 마이페이지 수정 / 탈퇴 페이지 ]
+# [ 모바일 - 마이페이지 👉🏻 마이페이지 수정 유효성검사 페이지 👉🏻 마이페이지 수정 / 탈퇴 페이지 ]
 ![Group 14 (1)](https://user-images.githubusercontent.com/78816754/137948869-1dfe26d0-4a1d-4c59-8e49-d14f030584e4.png)
