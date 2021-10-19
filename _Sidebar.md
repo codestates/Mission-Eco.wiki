@@ -1,7 +1,7 @@
 - [홈](https://github.com/codestates/im31project21/wiki)
 - 팀
   - [Worklog](https://github.com/codestates/Memory.log-Client/wiki/%E2%9C%8F%EF%B8%8F)
-  - [Team Rule](https://github.com/codestates/Memory.log-Client/wiki/%F0%9F%9B%A0)
+  - [Team Rule](https://github.com/codestates/im31project21/wiki/%F0%9F%93%9D.md)
 - 기획
   - [Requirements](https://github.com/codestates/Memory.log-Client/wiki/Requirements)
   - [DB schema](https://github.com/codestates/Memory.log-Client/wiki/DB-Schema)
