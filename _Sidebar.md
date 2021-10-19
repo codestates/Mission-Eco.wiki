@@ -1,6 +1,6 @@
 - [홈](https://github.com/codestates/MissionEco/wiki)
 - 팀
-  - [Worklog](https://github.com/codestates/Memory.log-Client/wiki/%E2%9C%8F%EF%B8%8F)
+  - [Worklog](https://github.com/codestates/MissionEco/wiki/Worklog.md)
   - [Team Rule](https://github.com/codestates/MissionEco/wiki/%F0%9F%9B%A0.md)
 - 기획
   - [Requirements](https://github.com/codestates/Memory.log-Client/wiki/Requirements)
