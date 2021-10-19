@@ -1,4 +1,5 @@
 Bare minimum requirements
+
 스마트폰 카메라를 이용한 촬영 기능 (핵심 feature)
 추억을 사진으로 저장하기 위함
 사진에 노트 작성 기능
@@ -8,6 +9,7 @@ Bare minimum requirements
 로그인 기능 (회원가입, 로그인, 로그아웃)
 
 Advanced
+
 지도로 촬영 위치를 보는 기능
 핀으로 마킹
 친구 추가/삭제 기능
@@ -18,6 +20,7 @@ Advanced
 다크 모드
 
 Nightmare
+
 여행지 추천
 별도의 API 이용
 위치 기반으로 50km 이내 추천
