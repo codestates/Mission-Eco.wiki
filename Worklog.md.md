@@ -4,7 +4,7 @@
 <br>
 <br>
 <details>
-<summary>김소현</summary>
+<summary>김수경</summary>
 <ul>
 <li><a href=https://github.com/sokim1616><img src=https://img.shields.io/badge/Github-sokim1616-181717?style=for-the-badge&logo=GitHub/></a></li>
   <li>Position: Full Stack</li>
@@ -46,7 +46,7 @@
 </details>
 <br>
 <details>
-<summary>경두현</summary>
+<summary>김양현</summary>
 <ul>
 <li>
 <a href=https://github.com/kyung-douhyun><img src=https://img.shields.io/badge/Github-kyungdouhyun-181717?style=for-the-badge&logo=GitHub/></a></li>
@@ -70,7 +70,7 @@
 </details>
 <br>
 <details>
-<summary>김현규</summary>
+<summary>김효영</summary>
 <ul>
 <li><a href=https://github.com/codeFabian><img src=https://img.shields.io/badge/Github-codeFabian-181717?style=for-the-badge&logo=GitHub/></a></li>
   <li>Position: Front-End</li>
@@ -104,7 +104,7 @@
 </details>
 <br>
 <details>
-<summary>변민우</summary>
+<summary>조현진</summary>
 <ul>
   <li><a href=https://github.com/bombamong><img src=https://img.shields.io/badge/Github-bombamong-181717?style=for-the-badge&logo=GitHub/></a> 
  </li>
