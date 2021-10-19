@@ -21,6 +21,7 @@ Bare minimum requirements
 
 회원가입 기능 
 - 이메일, 패스워드, 닉네임 유효성검사 
+- bcrypt 암호화
 
 마이페이지 기능 
  - 닉네임, 비밀번호 수정 기능 
