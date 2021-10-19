@@ -4,14 +4,14 @@
   - [Team Rule](https://github.com/codestates/MissionEco/wiki/%F0%9F%9B%A0.md)
 - 기획
   - [Requirements](https://github.com/codestates/MissionEco/wiki/Requirements.md)
-  - [DB schema]()
-  - [Prototype]()
   - [Wireframe](https://github.com/codestates/MissionEco/wiki/Wireframe.md)
-  - [UI Design]()
-  - [Final App View]()
+  - [DB schema](https://github.com/codestates/MissionEco/wiki/DB-Schema.md)
   - [API](https://github.com/codestates/MissionEco/wiki/API.md)
   - [FlowChart]()
-
+  - [Prototype]()
+  - [UI Design]()
+  - [Final App View]()
+  
 - [기술 레퍼런스]()
 
 - [SideBar Guide Reference]()
