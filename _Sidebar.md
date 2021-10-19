@@ -6,7 +6,7 @@
   - [Requirements]()
   - [DB schema]()
   - [Prototype]()
-  - [Wireframe]()
+  - [Wireframe](https://github.com/codestates/MissionEco/wiki/Wireframe.md)
   - [UI Design]()
   - [Final App View]()
   - [API]()
