@@ -5,7 +5,7 @@
 ![모바일 - 메인 와이어프레임](https://user-images.githubusercontent.com/78816754/137854481-7526087b-4084-4a98-8f72-26088c60fb57.png)
 # &nbsp; 
 
-# &nbsp; &nbsp; [ 모바일 - 챌린지 리스트 페이지 👉🏻 각 챌린지별 상세 페이지 👉🏻 챌린지 포스팅 페이지 ]
+# &nbsp; [ 모바일 - 챌린지 리스트 페이지 👉🏻 각 챌린지별 상세 페이지 👉🏻 챌린지 포스팅 페이지 ]
 ![Group 3 (1)](https://user-images.githubusercontent.com/78816754/137943727-c329e14b-ce0c-40ea-bdd6-6a6810b3e243.png)
 
 # &nbsp; 
