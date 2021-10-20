@@ -1,0 +1,4 @@
+# API Document
+## /user
+
+## /mypage
