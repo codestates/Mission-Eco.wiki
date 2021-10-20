@@ -6,7 +6,7 @@
   - [Requirements](https://github.com/codestates/MissionEco/wiki/Requirements.md)
   - [Wireframe](https://github.com/codestates/MissionEco/wiki/Wireframe.md)
   - [DB schema](https://github.com/codestates/MissionEco/wiki/DB-Schema.md)
-  - [API](https://github.com/codestates/MissionEco/wiki/API Document)
+  - [API](https://github.com/codestates/MissionEco/wiki/API-Document)
   - [FlowChart]()
   - [Prototype]()
   - [UI Design]()
