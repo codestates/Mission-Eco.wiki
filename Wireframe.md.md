@@ -25,7 +25,8 @@
 
 
 ## [ 모바일 - 마이페이지 👉🏻 마이페이지 수정 유효성검사 페이지 👉🏻 마이페이지 수정 / 탈퇴 페이지 ]
-![Group 14 (1)](https://user-images.githubusercontent.com/78816754/137948869-1dfe26d0-4a1d-4c59-8e49-d14f030584e4.png)
+
+![Group 19](https://user-images.githubusercontent.com/78816754/138041325-f7c52dfc-0a80-4046-a578-9f51061e7cc1.png)
 
 # &nbsp; 
 
