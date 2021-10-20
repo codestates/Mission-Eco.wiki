@@ -1,2 +1,2 @@
 # DB Schema
-![memorylog_db_dschema](https://user-images.githubusercontent.com/58412533/89765812-052e7580-db32-11ea-92b8-89a8f325e74c.png)
+<img width="1379" alt="7b0919a1ff6b7797" src="https://user-images.githubusercontent.com/78816754/138032945-b458f5c9-30cc-4d34-9ebf-4f1faf3b2c23.png">
