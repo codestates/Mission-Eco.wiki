@@ -8,7 +8,7 @@
   - [Wireframe](https://github.com/codestates/MissionEco/wiki/Wireframe.md)
   - [UI Design]()
   - [Final App View]()
-  - [DB schema](https://github.com/codestates/MissionEco/wiki/DB-Schema.md)
+  - [DB Schema](https://github.com/codestates/MissionEco/wiki/DB-Schema.md)
   - [API](https://github.com/codestates/MissionEco/wiki/API-Document)
   - [Architecture Diagram](https://github.com/codestates/MissionEco/wiki/%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98-%EB%8B%A4%EC%9D%B4%EC%96%B4%EA%B7%B8%EB%9E%A8)
   - [FlowChart]()
