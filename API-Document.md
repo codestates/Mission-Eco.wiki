@@ -1,5 +1,6 @@
 # API Document
-<p>URL: https://app.gitbook.com/s/n2NqRudXrxHQtSExsdwG/user</p>
+<p> URL: https://app.gitbook.com/s/n2NqRudXrxHQtSExsdwG/user </p>
+
 ## /user
 ![](https://cdn.discordapp.com/attachments/900018426385424444/900386862491926569/screencapture-app-gitbook-s-n2NqRudXrxHQtSExsdwG-user-2021-10-20-23_12_40.png)
 ## /mypage
