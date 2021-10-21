@@ -7,7 +7,7 @@
 <summary>김수경</summary>
 <ul>
 <li><a href=https://github.com/eden0514><img src=https://img.shields.io/badge/Github-eden0514-369f36?style=for-the-badge&logo=GitHub/></a></li>
-  <li>Position: </li>
+  <li>Position: Back-end</li>
   <li>Stack: </li>
   <li><span>Contributions</span>
     <ul>
@@ -21,7 +21,7 @@
 <ul>
 <li>
 <a href=https://github.com/loocia1910><img src=https://img.shields.io/badge/Github-loocia1910-b94ce1?style=for-the-badge&logo=GitHub/></a></li>
-  <li>Position: </li>
+  <li>Position: Back-end</li>
   <li>Stack</li>
 <p></p>
   <li><span>Contributions</span>
@@ -35,7 +35,7 @@
 <summary>김효영</summary>
 <ul>
 <li><a href=https://github.com/HYO00><img src=https://img.shields.io/badge/Github-HYO00-ffd500?style=for-the-badge&logo=GitHub/></a></li>
-  <li>Position: </li>
+  <li>Position: Front-end</li>
   <li>Stack: </li>
   <li><span>Contributions</span>
     <ul>
@@ -48,7 +48,7 @@
 <summary>조현진</summary>
 <ul>
 <li><a href=https://github.com/cho-hyeonjin><img src=https://img.shields.io/badge/Github-chohyeonjin-ee7f00?style=for-the-badge&logo=GitHub/></a></li>
-  <li>Position: </li>
+  <li>Position: Front-end</li>
   <li>Stack: </li>
   <li><span>Contributions</span>
     <ul>
