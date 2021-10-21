@@ -1,5 +1,4 @@
 # API Document
-<p> <a href="https://app.gitbook.com/s/n2NqRudXrxHQtSExsdwG/user" alt="">API 문서 URL</a> </p>
 
 ## /user
 ![](https://cdn.discordapp.com/attachments/900018426385424444/900386862491926569/screencapture-app-gitbook-s-n2NqRudXrxHQtSExsdwG-user-2021-10-20-23_12_40.png)
