@@ -1,7 +1,7 @@
 🌱🌳 &nbsp; Welcome to **Mission Eco** wiki ! &nbsp; 🌊🌏
 
 # ABOUT
-유난이 아니다! 우리 모두 다함께 Mission Eco!  
+### 유난이 아니다! 우리 모두 다함께 Mission Eco!  
 give it a try!  
 환경을 생각해 어떤 실천을 하고 싶지만 어떻게 시작해야할지 모를 때, 또는 이런 행위를 한다고 해서 뭐 달라지겠어?  
 나만 혹시 이렇게 유난을 떠는 건 아닌지 생각이 될 때 Mission-Eco가 여러분의 곁에 있습니다!  
