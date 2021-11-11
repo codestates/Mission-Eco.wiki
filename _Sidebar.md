@@ -14,4 +14,3 @@
   - [Architecture Diagram](https://github.com/codestates/Mission-Eco/wiki/Architecture-Diagram)
   - [FlowChart]()
   
-- [기술 레퍼런스]()
