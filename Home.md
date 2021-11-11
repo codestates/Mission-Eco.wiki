@@ -40,3 +40,16 @@ give it a try!
 ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
 
 # CONTRIBUTORS
+
+* 김효영
+  * Team Leader
+  * Front-End
+* 김수경
+  * Team Member
+  * Back-End
+* 김양현
+  * Team Member
+  * Back-End
+* 조현진
+  * Team Member
+  * Front-End
