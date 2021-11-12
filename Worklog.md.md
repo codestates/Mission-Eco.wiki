@@ -22,14 +22,18 @@
 <li>
 <a href=https://github.com/loocia1910><img src=https://img.shields.io/badge/Github-loocia1910-b94ce1?style=for-the-badge&logo=GitHub/></a></li>
   <li>Position: Back-end ⇒ Front-end</li>
-  <ul>Stack
-    <li>Back-end: Node.js, AWS (S3, EC2, RDS), jwt</li>
-    <li>Front-end: React, axios, styled-component</li>
-  </ul>
+  <li>Stack
+    <ul>
+      <li>Back-end: Node.js, AWS (S3, EC2, RDS), jwt</li>
+      <li>Front-end: React, axios, styled-component</li>
+    </ul>
+  </li>
 <p></p>
   <li><span>Contributions</span>
     <ul>
-      <li> 
+      <li>Back-end</li>
+         <p>1. AWS 배포 (EC2 인스턴스 생성, S3 호스팅, RDS 연결)</p>
+      <li>Front-end</li>
     </ul>
 </ul>
 </details>
