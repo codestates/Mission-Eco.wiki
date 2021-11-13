@@ -10,10 +10,101 @@
   <li>Position: Back-end</li>
   <li>Stack: </li>
   <li><span>Contributions</span>
+  <details>
+<summary>Back-end</summary>
+<ol>
+<li>회원가입
     <ul>
-      <li></li>
+        <li>유저 닉네임,이메일 유효성 검사 기능 구현</li>
     </ul>
-  </li>
+</li>
+<li>
+카카오 Oauth 로그인 기능 구현
+</li>
+<li>
+마이페이지  
+<ul>
+    <li>
+    회원정보 수정 기능 구현
+    </li>
+    <li>
+    회원 탈퇴 기능 구현
+    </li>
+    <li>
+    마이페이지 회원정보 및 좋아요한 리스트, 작성한 로그 조회 기능 구현
+    </li>
+    <li>
+    회원정보 변경 시 기존 비밀번호 확인 기능 구현
+    </li>
+</ul>
+</li>
+<li>
+챌린지
+<ul>
+    <li>
+    챌린지 목록 조회 기능 구현
+    </li>
+    <li>
+    챌린지 좋아요/ 좋아요 취소 기능 구현
+    </li>
+</ul>
+</li>
+<li>
+챌린지 로그
+<ul>
+    <li>챌린지 로그 조회 기능 구현</li>
+    <li>챌린지 로그 등록 기능 구현</li>
+    <li>챌린지 로그 삭제 기능 구현</li>
+</ul>
+</li>
+<li>
+뱃지
+<ul>
+    <li>뱃지 리스트 조회 기능 구현</li>
+    <li>뱃지 등록 기능 구현</li>
+    <li>유저의 뱃지 리스트 조회 기능 구현</li>
+</ul>
+</li>
+<li>
+관리자 페이지
+<ul>
+    <li>관리자 페이지 로그인 기능 구현</li>
+    <li>관리자 챌린지 추가 등록 기능 구현</li>
+    <li>관리자 챌린지 로그 삭제 기능 구현</li>
+</ul>
+</li>
+<li>
+DB 스키마 작성 및 API 문서 작성
+</li>
+<li>
+Sequelize 모델 관계설정 및 DB 구축
+</li>
+<li>
+Teachable Machine 모델 생성
+</li>
+</ol>
+</details>
+<details>
+<summary>Front-end</summary>
+<ol>
+<li>
+No data 컴포넌트  생성 및 css 구현
+</li>
+<li>
+Loading 컴포넌트 생성 및 css 구현
+</li>
+<li>
+관리자 페이지
+<ul>
+    <li>관리자 로그인 페이지</li>
+    <li>챌린지 로그 검색 필터 기능 구현</li>
+    <li>챌린지 로그 삭제 기능 구현</li>
+    <li>챌린지 리스트 페이지 네이션 기능 구현</li>
+    <li>챌린지 추가 페이지 기능 구현</li>
+</ul>
+</li>
+</ol>
+</details>
 </details>
 <br>
 <details>
