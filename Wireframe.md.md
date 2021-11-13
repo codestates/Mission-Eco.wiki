@@ -40,14 +40,14 @@
 <summary>MyPage</summary>
 <div markdown="1">
 
-<img src="" width="40%">
+<img src="https://cdn.discordapp.com/attachments/840550010826915841/909002555634384946/unknown.png" width="40%">
 </div>
 </details>
 <details>
-<summary>MyPage</summary>
+<summary>Upload Page</summary>
 <div markdown="1">
 
-<img src="https://cdn.discordapp.com/attachments/840550010826915841/909002555634384946/unknown.png" width="40%">
+<img src="" width="40%">
 </div>
 </details>
 
