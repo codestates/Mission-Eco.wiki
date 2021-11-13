@@ -5,7 +5,7 @@
 - 기획
   - [TodoList](https://github.com/codestates/Mission-Eco/wiki/Todo-list)
   - [Requirements](https://github.com/codestates/MissionEco/wiki/Requirements)
-  - [Prototype]()
+  - [Prototype](https://github.com/codestates/Mission-Eco/wiki/Prototype.md)
   - [Wireframe](https://github.com/codestates/MissionEco/wiki/Wireframe.md)
   - [UI Design]()
   - [Final App View]()
