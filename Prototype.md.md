@@ -18,7 +18,15 @@
 ![연습장-32](https://user-images.githubusercontent.com/78816754/141612011-a7b31f0a-364b-4bb5-bb59-8e914b5c43ce.jpg)
 ![연습장-33](https://user-images.githubusercontent.com/78816754/141612013-73b5748f-8ba4-43e5-8a49-430d43139328.jpg)
 ![연습장-34](https://user-images.githubusercontent.com/78816754/141612014-e0521fbd-82de-4064-95ac-9728930177f4.jpg)
+
+&nbsp;
+
+### &nbsp;  &nbsp;  &nbsp;  &nbsp; &nbsp;  &nbsp;  &nbsp;  &nbsp;  &nbsp;  &nbsp;  &nbsp;  &nbsp;  &nbsp;  &nbsp;  &nbsp;  &nbsp;   관리자 로그인 페이지
+
 ![연습장-35](https://user-images.githubusercontent.com/78816754/141612015-8a2e688b-ae2a-4ae4-8d4b-ec0d7a29b0d3.jpg)
+
+### &nbsp;  &nbsp;  &nbsp;  &nbsp; &nbsp;  &nbsp;  &nbsp;  &nbsp;  &nbsp;  &nbsp;  &nbsp;  &nbsp;  &nbsp;  &nbsp;  &nbsp;  &nbsp;   관리자 로그인 통과시 이동하는 페이지
+
 ![연습장-36](https://user-images.githubusercontent.com/78816754/141612016-28053f24-5e3a-4426-8f64-929c03f40e87.jpg)
 ![연습장-37](https://user-images.githubusercontent.com/78816754/141612017-511f7c9d-0b49-462d-a91e-0e5494cba7ff.jpg)
 ![연습장-38](https://user-images.githubusercontent.com/78816754/141612018-924df159-7c0b-46ed-9333-c7d1ca2e82ab.jpg)
