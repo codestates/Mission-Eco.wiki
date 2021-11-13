@@ -8,7 +8,12 @@
 <ul>
 <li><a href=https://github.com/eden0514><img src=https://img.shields.io/badge/Github-eden0514-369f36?style=for-the-badge&logo=GitHub/></a></li>
   <li>Position: Back-end</li>
-  <li>Stack: </li>
+  <li>Stack
+   
+- **Back-end** : Node.js, Express, Mysql, Sequelize
+- **Front-end** : Javascript, react, redux, styled-components, axios
+
+</li>
   <li><span>Contributions</span>
   <details>
 <summary>Back-end</summary>
