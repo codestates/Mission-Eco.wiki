@@ -6,7 +6,7 @@
   - [TodoList](https://github.com/codestates/Mission-Eco/wiki/Todo-list)
   - [Requirements](https://github.com/codestates/MissionEco/wiki/Requirements)
   - [Prototype](https://github.com/codestates/Mission-Eco/wiki/Prototype.md)
-  - [Wireframe](https://github.com/codestates/MissionEco/wiki/Wireframe.md)
+  - [Wireframe](https://github.com/codestates/Mission-Eco/wiki/Wireframe)
   - [UI Design]()
   - [Final App View]()
   - [DB Schema](https://github.com/codestates/Mission-Eco/wiki/DB-Schema)
