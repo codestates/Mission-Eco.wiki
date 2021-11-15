@@ -1,6 +1,6 @@
 <details>
 <summary>회원가입</summary>
-![회원가입](https://user-images.githubusercontent.com/81205088/141710716-8bfb7e83-b7b7-496f-b320-59fcd5d6def6.gif)
+<img width="900" alt="회원가입" src="https://user-images.githubusercontent.com/81205088/141710716-8bfb7e83-b7b7-496f-b320-59fcd5d6def6.gif" />
 </details>
 <details>
 <summary>로그인</summary>
