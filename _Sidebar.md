@@ -8,7 +8,7 @@
   - [Prototype](https://github.com/codestates/Mission-Eco/wiki/Prototype.md)
   - [Wireframe](https://github.com/codestates/Mission-Eco/wiki/Wireframe)
   - [UI Design](https://github.com/codestates/Mission-Eco/wiki/UI%EB%94%94%EC%9E%90%EC%9D%B8)
-  - [Final App View]()
+  - [Final App View](https://github.com/codestates/Mission-Eco/wiki/Final-App-View)
   - [DB Schema](https://github.com/codestates/Mission-Eco/wiki/DB-Schema)
   - [API](https://github.com/codestates/MissionEco/wiki/API-Document)
   - [Architecture Diagram](https://github.com/codestates/Mission-Eco/wiki/Architecture-Diagram)
