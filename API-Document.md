@@ -29,7 +29,7 @@ gitbook 주소 : https://undefined-14.gitbook.io/mission-eco/
 <details>
 <summary>/auth</summary>
 
-![](https://cdn.discordapp.com/attachments/840550010826915841/907990205896745000/auth_-_Mission-.png)
+![](https://cdn.discordapp.com/attachments/840550010826915841/910021949802029086/2021-11-16_1.22.01.png)
 </details>
 <details>
 <summary>/admin</summary>
