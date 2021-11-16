@@ -1,24 +1,39 @@
 # API Document
 gitbook 주소 : https://undefined-14.gitbook.io/mission-eco/
 
-## /badge
+<details>
+<summary>/badge</summary>
 
 ![](https://cdn.discordapp.com/attachments/840550010826915841/907987643982295080/badge_-_Mission.png)
+</details>
+<details>
+<summary>/mypage</summary>
 
-## /mypage
 ![](https://cdn.discordapp.com/attachments/840550010826915841/907988341771890759/mypage_-_Missio.png)
+</details>
+<details>
+<summary>/challenge-log</summary>
 
-## /challenge-log
 ![](https://cdn.discordapp.com/attachments/840550010826915841/907988958187757588/challenge-log_-.png)
+</details>
+<details>
+<summary>/challenge</summary>
 
-## /challenge
 ![](https://cdn.discordapp.com/attachments/840550010826915841/907989728035495976/challenge_-_Mis.png)
+</details>
+<details>
+<summary>/user</summary>
 
-## /user
 ![](https://cdn.discordapp.com/attachments/840550010826915841/907990205896745000/user_-_Mission-.png)
+</details>
+<details>
+<summary>/auth</summary>
 
-## /auth
-![](https://cdn.discordapp.com/attachments/840550010826915841/907990466467876894/user_-_Mission-.png)
+![](https://cdn.discordapp.com/attachments/840550010826915841/907990205896745000/auth_-_Mission-.png)
+</details>
+<details>
+<summary>/admin</summary>
 
-## /admin
 ![](https://cdn.discordapp.com/attachments/840550010826915841/907990963258003456/admin_-_Mission.png)
+</details>
+
